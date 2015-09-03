@@ -17,24 +17,24 @@ Socket.io library
 How to install
 
 
-## Step 1: Clone this repo :
+### ## Step 1: Clone this repo :
 
 $ git clone https://github.com/medamineDev/chat_server.git
 
 
-## Step 2: Install composer packages
+### ## Step 2: Install composer packages
 
 $ cd Chat_server/server
 $ composer install
 
 
-## # Step 2: Migrate & Populate Database (set you mysql configuration first)
+### ## # Step 2: Migrate & Populate Database (set you mysql configuration first)
 
 
 $ php artisan migrate
 
 
-## # step3 : install and run Redis 
+### ## # step3 : install and run Redis 
 
 ubunto : https://www.digitalocean.com/community/tutorials/how-to-install-and-use-redis
 
@@ -42,7 +42,7 @@ Windows :  http://freshclickmedia.co.uk/2013/09/installing-redis-on-windows/
 
 
 
-## # **Step4 : Let's run :)**
+### ## # **Step4 : Let's run :)**
 
 
 
